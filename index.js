@@ -1,3 +1,7 @@
+const express = require('express');
+const web = express();
+web.get('/', (req,res)=>res.send('EMMIER BUSHE IS LIVE 👑 - Powered by Emmier Bushe Tech Solutions'));
+web.listen(process.env.PORT || 3000, ()=>console.log('Web alive'));
 const { default: makeWASocket, useMultiFileAuthState, DisconnectReason, fetchLatestBaileysVersion, downloadContentFromMessage } = require('@whiskeysockets/baileys');
 const pino = require('pino');
 const axios = require('axios');
